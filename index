@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Argonautica – A Multicultural Religious Study</title>
+    <meta name="description" content="Dissertation summary: Argonautica – a multicultural study focusing on its religious aspects." />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+        :root {
+            --bg: #f9f9f9;
+            --fg: #1d1d1d;
+            --accent: #336699;
+            --accent2: #cc9933;
+            --gray: #555;
+            --card: #ffffff;
+            --shadow: rgba(0, 0, 0, 0.08);
+            --max-width: 960px;
+        }
+        body {
+            margin: 0;
+            font-family: "Helvetica Neue", Arial, sans-serif;
+            background: var(--bg);
+            color: var(--fg);
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(120deg, var(--accent), var(--accent2));
+            color: #fff;
+            padding: 48px 24px;
+            text-align: center;
+            box-shadow: 0 4px 20px var(--shadow);
+        }
+        header h1 {
+            margin: 0 0 8px 0;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+        header p {
+            margin: 8px 0 0 0;
+            font-size: 1.05rem;
+        }
+        nav {
+            background: #fff;
+            padding: 12px 0;
+            box-shadow: 0 1px 4px var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 999;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0 auto;
+            max-width: var(--max-width);
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        nav a {
+            text-decoration: none;
+            color: var(--accent);
+            font-weight: 600;
+            padding: 8px 12px;
+            border-radius: 4px;
+            transition: background 0.2s ease, color 0.2s ease;
+        }
+        nav a:hover {
+            background: var(--accent);
+            color: #fff;
+        }
+        main {
+            max-width: var(--max-width);
+            margin: 32px auto 64px auto;
+            padding: 0 16px;
+        }
+        section {
+            background: var(--card);
+            border-radius: 10px;
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: 0 2px 6px var(--shadow);
+        }
+        section h2 {
+            margin-top: 0;
+            color: var(--accent);
+        }
+        .highlight {
+            background: rgba(51,102,153,0.08);
+            border-left: 4px solid var(--accent);
+            padding: 12px;
+            margin: 16px 0;
+            border-radius: 6px;
+        }
+        .two-col {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 16px;
+        }
+        footer {
+            text-align: center;
+            padding: 16px;
+            color: var(--gray);
+            font-size: 0.9rem;
+            margin: 16px 0 32px 0;
+        }
+        a.source {
+            color: var(--accent2);
+            font-weight: 600;
+            text-decoration: none;
+        }
+        a.source:hover {
+            text-decoration: underline;
+        }
+        .timeline {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 14px;
+        }
+        .timeline-item {
+            background: #f3f6fb;
+            border-left: 5px solid var(--accent);
+            padding: 12px 14px;
+            border-radius: 6px;
+        }
+        .timeline-item strong {
+            color: var(--accent);
+        }
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 12px 0;
+        }
+        .tag {
+            background: rgba(204,153,51,0.15);
+            color: var(--accent2);
+            padding: 6px 10px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Argonautica</h1>
+        <p>A Multicultural Study with Focus on the Religious Aspects</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#abstract">Abstract</a></li>
+            <li><a href="#context">Historical Context</a></li>
+            <li><a href="#methodology">Methodology</a></li>
+            <li><a href="#analysis">Key Analysis</a></li>
+            <li><a href="#findings">Findings</a></li>
+            <li><a href="#impact">Impact</a></li>
+            <li><a href="#resources">Resources</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="abstract">
+            <h2>Abstract</h2>
+            <p>
+                <em>Argonautica</em> is an epic poem attributed to Apollonius of Rhodes, chronicling Jason’s quest 
+                for the Golden Fleece. This dissertation explores the poem through a multicultural lens, focusing 
+                on its religious dimensions and how varied cultural influences shape depictions of the gods, rituals, 
+                and sacred symbolism. The work compares Hellenistic religious thought with Near Eastern, Anatolian, 
+                and North African influences, highlighting syncretic traditions in the Argonauts’ journey.
+            </p>
+            <div class="tags">
+                <span class="tag">Hellenistic Religion</span>
+                <span class="tag">Syncretism</span>
+                <span class="tag">Comparative Mythology</span>
+                <span class="tag">Textual Analysis</span>
+                <span class="tag">Cultural Exchange</span>
+            </div>
+        </section>
+
+        <section id="context">
+            <h2>Historical Context</h2>
+            <div class="two-col">
+                <div>
+                    <h3>Hellenistic World</h3>
+                    <p>
+                        The <em>Argonautica</em> was composed during the Hellenistic period, a time characterized by 
+                        expanding Greek culture across the Eastern Mediterranean. This environment fostered a dynamic exchange of 
+                        religious ideas and practices among different societies.
+                    </p>
+                    <div class="highlight">
+                        <strong>Key Question:</strong><br />
+                        How did the broader Hellenistic environment shape the religious portrayals in the poem?
+                    </div>
+                </div>
+                <div>
+                    <h3>Cultural Crossroads</h3>
+                    <p>
+                        The poem hints at Near Eastern and Anatolian religious motifs, as well as Egyptian influences. The 
+                        encounters with foreign lands in the narrative embody how the Greeks interpreted—and sometimes 
+                        adopted—foreign cults and rituals.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="methodology">
+            <h2>Methodology</h2>
+            <div class="two-col">
+                <div>
+                    <h3>Textual Analysis</h3>
+                    <p>
+                        Close reading of primary passages, focusing on invocations, hymns, omens, and divine interactions. 
+                        The study isolates religious references to evaluate how these reinforce or challenge traditional 
+                        Hellenic paradigms.
+                    </p>
+                </div>
+                <div>
+                    <h3>Comparative Religion</h3>
+                    <p>
+                        Comparing the poem’s religious elements with contemporaneous texts and inscriptions from the 
+                        Greek world, Anatolia, Phoenicia, and Egypt. This highlights where syncretism may be present and 
+                        how foreign motifs appear in the Argonauts’ narrative.
+                    </p>
+                </div>
+            </div>
+            <div class="highlight">
+                <strong>Sources and Tools:</strong> Greek manuscripts, scholarly translations, epigraphic data, 
+                secondary scholarship on Hellenistic religion, and modern theories of cultural exchange.
+            </div>
+        </section>
+
+        <section id="analysis">
+            <h2>Key Analysis</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <strong>Divine Agency:</strong><br />
+                    The gods in <em>Argonautica</em> often mediate between Greek and foreign cults, 
+                    reflecting the fluidity of religious practice in the Hellenistic era.
+                </div>
+                <div class="timeline-item">
+                    <strong>Rituals &amp; Sacrifice:</strong><br />
+                    Descriptions of sacrifice, propitiation, and omens parallel ritual practices documented in 
+                    Mediterranean sanctuaries and demonstrate evolving religious priorities.
+                </div>
+                <div class="timeline-item">
+                    <strong>Sacred Geography:</strong><br />
+                    Places like Lemnos, Colchis, and Crete serve as cultural contact zones, 
+                    each with distinct religious traditions portrayed in the narrative.
+                </div>
+                <div class="timeline-item">
+                    <strong>Symbolism of the Golden Fleece:</strong><br />
+                    The Golden Fleece can be read as a sacred object embodying kingship, ritual fertility, 
+                    or divine favor—its meaning varies by the lens of different local traditions.
+                </div>
+            </div>
+        </section>
+
+        <section id="findings">
+            <h2>Findings</h2>
+            <ul>
+                <li>
+                    <strong>Syncretic Portrayals:</strong> The poem reveals a blending of Greek religious norms with 
+                    elements drawn from neighboring cultures, illustrating the permeability of religious boundaries.
+                </li>
+                <li>
+                    <strong>Cultural Mediation:</strong> Jason and the Argonauts often act as intermediaries, 
+                    navigating foreign rites in a way that suggests both curiosity and caution.
+                </li>
+                <li>
+                    <strong>Ritual Diversity:</strong> Variations in ritual practice underscore the diversity within 
+                    the Hellenistic world, challenging the notion of a unified Greek religion.
+                </li>
+            </ul>
+            <div class="highlight">
+                <strong>Conclusion:</strong><br />
+                <em>Argonautica</em> demonstrates how epic poetry became a vessel for integrating diverse religious 
+                ideas, revealing a multicultural dialogue about the divine in the Hellenistic age.
+            </div>
+        </section>
+
+        <section id="impact">
+            <h2>Impact &amp; Significance</h2>
+            <p>
+                This dissertation underscores the complexity of religious life in Hellenistic literature. By examining 
+                <em>Argonautica</em> through a multicultural lens, it shows how epic narratives can preserve, adapt, 
+                and spread religious concepts across borders. These insights contribute to our understanding of cultural 
+                exchange, syncretism, and the evolution of ritual in antiquity.
+            </p>
+            <p>
+                <strong>Applications:</strong> Comparative studies, religious history, classics, and interdisciplinary 
+                approaches to Mediterranean cultures.
+            </p>
+        </section>
+
+        <section id="resources">
+            <h2>Resources &amp; Further Reading</h2>
+            <p>
+                <em>Replace the placeholders below with your own references.</em>
+            </p>
+            <ul>
+                <li>Apollonius of Rhodes, <em>Argonautica</em> (editions &amp; translations).</li>
+                <li>Studies on Hellenistic religion and syncretism.</li>
+                <li>Articles on Near Eastern, Anatolian, and Egyptian cultic practices.</li>
+                <li>Modern analyses of epic symbolism and sacred objects.</li>
+            </ul>
+            <p>
+                <a class="source" href="https://classics.mit.edu/Apollonius/argonautica.html" target="_blank" rel="noopener">Sample Public Domain Text</a>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        &copy; <span id="year"></span> Argonautica Dissertation &nbsp;|&nbsp; Built for GitHub Pages
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
